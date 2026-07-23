@@ -40,11 +40,11 @@ Lead every listing with #1. The business surface is the "…and it all comes wit
 - Logo (PNG): `https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/bandsaas_logo_default.png`
 - Wordmark (SVG): `https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/bandsaas-black-words.svg`
 
-### Demo videos (all verified 200 — poster `.jpg` + `.mp4` + `.webm`)
+### Demo videos (all verified 200 — animated `.gif` + `.mp4` + `.webm` + poster `.jpg`)
 Base: `https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/`
 - **Hero (lead with this):** `cli-licensing` — register a track by ISRC + issue an AI licence.
 - `cli-music`, `cli-merch`, `cli-events`, `cli-fans`, `cli-crowdfunding`, `cli-design`.
-- Pattern per clip: `cli-<name>-poster.jpg` (inline thumb) → link to `cli-<name>.mp4` (full res). GitHub READMEs don't inline external `.mp4`, so embed the poster as a clickable thumbnail. No `.gif` exists on the CDN (returns 403).
+- Pattern per clip: inline `cli-<name>.gif` (autoplays in GitHub READMEs) linked to `cli-<name>.mp4` (full res). GitHub READMEs don't inline external `.mp4` but DO autoplay `.gif`, so embed the gif as a clickable thumbnail. GIFs generated from the landing `.mp4`s (ffmpeg two-pass palettegen, 12fps/720px, 220–354KB each) and uploaded to the same demo prefix.
 
 ---
 

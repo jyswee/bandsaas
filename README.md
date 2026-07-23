@@ -13,9 +13,9 @@ AI companies are training on the world's music. BandSaaS is the platform that le
 
 **Works with:** Claude Code · Claude Web · Claude Desktop · Cursor · ChatGPT · Cline · Windsurf · Raycast · any MCP client
 
-[![Watch: license a track to AI from your agent](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-licensing-poster.jpg)](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-licensing.mp4)
+[![Watch: license a track to AI from your agent](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-licensing.gif)](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-licensing.mp4)
 
-*Register a track by its ISRC and issue an AI licence — from your agent. [Watch the demo »](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-licensing.mp4)*
+*Register a track by its ISRC and issue an AI licence — from your agent. [Watch full-res »](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-licensing.mp4)*
 
 - **Endpoint:** `https://mcp.bandsaas.com/sse`
 - **Health:** `https://mcp.bandsaas.com/health`
@@ -75,11 +75,11 @@ Every part of the business, driven from an agent (click any thumbnail for the fu
 
 | Music | Merch | Events / ticketing |
 |---|---|---|
-| [![Upload and publish a track from your agent](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-music-poster.jpg)](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-music.mp4) | [![List and manage merch from your agent](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-merch-poster.jpg)](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-merch.mp4) | [![Create a gig with ticket tiers from your agent](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-events-poster.jpg)](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-events.mp4) |
+| [![Upload and publish a track from your agent](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-music.gif)](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-music.mp4) | [![List and manage merch from your agent](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-merch.gif)](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-merch.mp4) | [![Create a gig with ticket tiers from your agent](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-events.gif)](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-events.mp4) |
 
 | Fan subscriptions | Crowdfunding | Site design |
 |---|---|---|
-| [![See who subscribed this week from your agent](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-fans-poster.jpg)](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-fans.mp4) | [![Launch a crowdfunding campaign from your agent](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-crowdfunding-poster.jpg)](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-crowdfunding.mp4) | [![Restyle your site from your agent](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-design-poster.jpg)](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-design.mp4) |
+| [![See who subscribed this week from your agent](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-fans.gif)](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-fans.mp4) | [![Launch a crowdfunding campaign from your agent](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-crowdfunding.gif)](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-crowdfunding.mp4) | [![Restyle your site from your agent](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-design.gif)](https://prodmedia.tyga.host/public/tyga.cloud/landing/bandsaas.com/demo/cli-design.mp4) |
 
 ## Structured output
 
