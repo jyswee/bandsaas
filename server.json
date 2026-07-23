@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jyswee/bandsaas",
+  "description": "License your music to AI on your terms, and run your whole artist business. 41 tools, keyless.",
+  "repository": {
+    "url": "https://github.com/jyswee/bandsaas",
+    "source": "github"
+  },
+  "version": "1.2.0",
+  "websiteUrl": "https://bandsaas.com",
+  "remotes": [
+    {
+      "type": "sse",
+      "url": "https://mcp.bandsaas.com/sse",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional BandSaaS band key as a bearer token: 'Bearer bsk_...'. Not required — without one the server starts in keyless onboarding mode and an agent can self-sign-up via the bandsaas_signup tool.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

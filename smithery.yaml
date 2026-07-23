@@ -1,0 +1,13 @@
+# BandSaaS is a REMOTE MCP server (hosted HTTP + SSE) — not a local stdio/container server.
+# There is nothing to install or run: clients connect straight to the hosted endpoint.
+startCommand:
+  type: http
+  configSchema:
+    type: object
+    properties:
+      bearerToken:
+        type: string
+        description: Optional BandSaaS band key (bsk_...). Not required — without one the server starts in keyless onboarding mode and an agent can self-sign-up via the bandsaas_signup tool.
+remote:
+  url: https://mcp.bandsaas.com/sse
+  transport: sse
