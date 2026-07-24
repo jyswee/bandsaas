@@ -1,6 +1,6 @@
 {
   "name": "bandsaas-cli",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "BandSaaS CLI - platform management for coding agents and operators",
   "bin": {
     "bss": "bin/cli.js"
