@@ -1,6 +1,6 @@
 # BandSaaS — Remote MCP
 
-[![MCP](https://img.shields.io/badge/MCP-41_tools-d97706)](https://bandsaas.com)
+[![MCP](https://img.shields.io/badge/MCP-46_tools-d97706)](https://bandsaas.com)
 [![Remote](https://img.shields.io/badge/transport-remote%20HTTP%2FSSE-1c1917)](https://mcp.bandsaas.com/sse)
 [![Auth](https://img.shields.io/badge/auth-keyless-059669)](#keyless-onboarding)
 [![Website](https://img.shields.io/badge/bandsaas.com-1c1917)](https://bandsaas.com)
@@ -34,13 +34,23 @@ Five tools turn your agent into the control plane for who may train on your musi
 
 It's how an AI agent can *legally* read or reproduce a track — while the artist stays in control and gets paid. Every upload is screened for originality and registered with A2A Infrastructure; AI companies need a licence key to access the music.
 
+### …and the compliance evidence to prove it
+
+Five more read-only tools turn that audit trail into regulator-ready evidence — the paperwork an AI company (or its lawyers) needs to show its training data was licensed:
+
+- `bandsaas_compliance` — a point-in-time compliance snapshot.
+- `bandsaas_compliance_posture` — an at-a-glance posture check across the copyright controls.
+- `bandsaas_compliance_frameworks` — assessment mapped to the EU AI Act, NIST AI RMF, SOC 2, Colorado SB24-205 and GDPR.
+- `bandsaas_compliance_audit_events` — the OCSF audit event stream (filter by allowed / blocked).
+- `bandsaas_compliance_export` — export the evidence as a portable file.
+
 ## …and the whole artist platform comes with it
 
-BandSaaS is a multi-tenant platform where musicians build a site and sell **music, merch, tickets, fan subscriptions and crowdfunding** — keeping ~95% of revenue via Stripe Connect. This server exposes that whole surface as **41 tools** — exact parity with the `bss` CLI's per-band agent surface — led by **`bandsaas_tai`**, a built-in AI band manager with full context of the artist's catalog, merch, events, fans and settings. Ask it *"which track should I release next?"* or *"draft a tour announcement"* and it advises and takes safe actions on the artist's behalf.
+BandSaaS is a multi-tenant platform where musicians build a site and sell **music, merch, tickets, fan subscriptions and crowdfunding** — keeping ~95% of revenue via Stripe Connect. This server exposes that whole surface as **46 tools** — exact parity with the `bss` CLI's per-band agent surface, plus the AI-licensing and compliance suite — led by **`bandsaas_tai`**, a built-in AI band manager with full context of the artist's catalog, merch, events, fans and settings. Ask it *"which track should I release next?"* or *"draft a tour announcement"* and it advises and takes safe actions on the artist's behalf.
 
 ## Keyless onboarding
 
-No signup friction. A fresh agent starts with two tools — `bandsaas_get_started` and `bandsaas_signup`. After self-signup the full 41-tool set unlocks in place (via `notifications/tools/list_changed`). Signup returns a scoped `bsk_` key that works immediately for reads; **writes stay gated** until the human owner completes the 7-day-free-trial card check ($0 today), so the abuse surface is zero. The agent never handles a tenant ID — it's derived from the key.
+No signup friction. A fresh agent starts with two tools — `bandsaas_get_started` and `bandsaas_signup`. After self-signup the full 46-tool set unlocks in place (via `notifications/tools/list_changed`). Signup returns a scoped `bsk_` key that works immediately for reads; **writes stay gated** until the human owner completes the 7-day-free-trial card check ($0 today), so the abuse surface is zero. The agent never handles a tenant ID — it's derived from the key.
 
 ## Connect
 
@@ -83,11 +93,11 @@ Every part of the business, driven from an agent (click any thumbnail for the fu
 
 ## Structured output
 
-Every JSON-returning tool declares an `outputSchema` and returns `structuredContent` on `tools/call`, so directory scanners and typed clients get machine-readable results, not just text. (41 / 41 tools carry an `outputSchema`.)
+Every JSON-returning tool declares an `outputSchema` and returns `structuredContent` on `tools/call`, so directory scanners and typed clients get machine-readable results, not just text. (46 / 46 tools carry an `outputSchema`.)
 
 ## Docs
 
-- [`LISTING-KIT.md`](./LISTING-KIT.md) — canonical copy/metadata for every MCP-directory listing + the full 41-tool inventory.
+- [`LISTING-KIT.md`](./LISTING-KIT.md) — canonical copy/metadata for every MCP-directory listing + the full 46-tool inventory.
 - [`server.json`](./server.json) — MCP registry manifest.
 
 ## License
