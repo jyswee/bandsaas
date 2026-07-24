@@ -1,0 +1,40 @@
+{
+  "name": "bandsaas-cli",
+  "version": "1.4.0",
+  "description": "BandSaaS CLI - platform management for coding agents and operators",
+  "bin": {
+    "bss": "bin/cli.js"
+  },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "jyswee <jyswee@gmail.com>",
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://bandsaas.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jyswee/bandsaas.git"
+  },
+  "keywords": [
+    "bandsaas",
+    "music",
+    "band",
+    "platform",
+    "admin",
+    "cli",
+    "agent",
+    "coding-agent",
+    "ai-agent",
+    "claude",
+    "cursor",
+    "windsurf"
+  ],
+  "devDependencies": {
+    "javascript-obfuscator": "^5.4.3"
+  },
+  "mcpName": "io.github.jyswee/bandsaas"
+}

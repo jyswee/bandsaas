@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "bandsaas": {
+      "url": "https://mcp.bandsaas.com/sse"
+    }
+  }
+}
