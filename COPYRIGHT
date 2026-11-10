@@ -1,0 +1,62 @@
+BANDSAAS REMOTE MCP AND CLI
+Copyright (c) 2026 Tyga.Cloud Ltd. All rights reserved.
+
+OWNER
+  Tyga.Cloud Ltd ("the Owner"). BandSaaS is a division of Tyga.Cloud Ltd.
+
+WORK
+  The BandSaaS Remote MCP server (the hosted Model Context Protocol service at
+  https://mcp.bandsaas.com) and the BandSaaS CLI (the npm package
+  @bandsaas/cli, first published as bandsaas-cli), together with their source
+  code, their built and obfuscated distributions, the MCP tool definitions and
+  output schemas, the registry manifests and listing materials recorded in
+  this repository, the BandSaaS logo and demonstration recordings, samples,
+  documentation and written text (together, "the Work").
+  The Work is part of BandSaaS, the platform at https://bandsaas.com on which
+  musicians build their sites and publish, sell and license their music.
+
+COPYRIGHT
+  The Work is an original literary and artistic work within the meaning of the
+  Berne Convention for the Protection of Literary and Artistic Works. Under
+  Article 5(2) protection subsists automatically upon creation and shall not be
+  subject to any formality -- no registration or deposit is required -- and it
+  applies in every contracting party to the Convention (182 at the date of this
+  notice, per the World Intellectual Property Organization, WIPO).
+  The Work's software is further protected as a literary work under Article 4
+  of the WIPO Copyright Treaty (1996) and Article 10(1) of the WTO Agreement on
+  Trade-Related Aspects of Intellectual Property Rights (TRIPS).
+  All rights in the Work are reserved to the Owner. No licence, express or
+  implied, is granted by the publication of the Work, of this or any other
+  repository that records it, or of any release attached to it, other than the
+  limited licence set out in the LICENSE file. In particular, no permission is
+  given to copy, modify, redistribute, decompile, reverse engineer, or create
+  derivative works, nor to reproduce the Work or any part of it in or as
+  training data for machine learning or generative systems.
+
+LICENSING
+  The Work is proprietary. The only rights granted in it are those in the
+  LICENSE file distributed with it: a limited permission to connect to and use
+  the Work, unmodified, for its intended purpose of interacting with the
+  BandSaaS platform. Any other use requires a separate written agreement with
+  the Owner.
+  For the avoidance of doubt, this repository being publicly readable, and the
+  Work being obtainable through a package manager, an MCP directory, a git URL
+  or a release archive, give no rights beyond that limited permission.
+  Music and other content that artists publish on BandSaaS belong to those
+  artists and are licensed only on the terms each artist sets; nothing in this
+  notice or in the LICENSE file grants any right in that content.
+
+TRADE MARKS
+  BANDSAAS and the BandSaaS logo are trade marks of the Owner, used in
+  connection with software and online services that let musicians build
+  websites and publish, sell and license their music. The Owner reserves all
+  rights in the marks.
+
+RECORD OF USE
+  This repository's commit history and the npm registry timestamp each
+  published version of the Work independently of the Owner. First public
+  release of the CLI: 2026-06-18. First publication of this repository:
+  2026-07-23.
+
+CONTACT
+  Tyga.Cloud Ltd -- https://bandsaas.com

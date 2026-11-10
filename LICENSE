@@ -1,6 +1,13 @@
 BandSaaS Remote MCP - End User License Agreement
 
 Copyright (c) 2026 Tyga.Cloud Ltd. All rights reserved.
+BandSaaS is a division of Tyga.Cloud Ltd.
+
+Copyright subsists automatically under Article 5(2) of the Berne Convention
+for the Protection of Literary and Artistic Works, without registration or
+other formality, and the software is further protected under Article 4 of the
+WIPO Copyright Treaty (1996) and Article 10(1) of TRIPS. See the COPYRIGHT
+file for the full notice.
 
 Permission is granted to connect to and use this remote service for its
 intended purpose (interacting with the BandSaaS platform at bandsaas.com).
@@ -10,6 +17,8 @@ You may NOT:
 - Redistribute, sublicense, or resell this software or service
 - Modify or create derivative works based on this software
 - Remove or alter any copyright notices contained in this software
+- Reproduce this software or any part of it in or as training data for
+  machine learning or generative systems
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,

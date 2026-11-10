@@ -102,4 +102,4 @@ Every JSON-returning tool declares an `outputSchema` and returns `structuredCont
 
 ## License
 
-Proprietary — Tyga.Cloud Ltd. See [LICENSE](./LICENSE).
+Proprietary. Copyright (c) 2026 Tyga.Cloud Ltd. BandSaaS is a division of Tyga.Cloud Ltd. Copyright subsists automatically under Article 5(2) of the Berne Convention. See [LICENSE](./LICENSE) and [COPYRIGHT](./COPYRIGHT).

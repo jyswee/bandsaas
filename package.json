@@ -1,23 +1,24 @@
 {
-  "name": "bandsaas-cli",
-  "version": "1.4.1",
+  "name": "@bandsaas/cli",
+  "version": "1.5.0",
   "description": "BandSaaS CLI - platform management for coding agents and operators",
   "bin": {
     "bss": "bin/cli.js"
   },
   "scripts": {
     "build": "node scripts/build.js",
-    "prepublishOnly": "npm run build"
+    "prepublishOnly": "npm run build",
+    "release": "U=$(npm whoami --userconfig \"$HOME/.npmrc-bandsaas\") && [ \"$U\" != jyswee ] && echo \"Publishing as $U\" && npm publish --userconfig \"$HOME/.npmrc-bandsaas\""
   },
   "engines": {
     "node": ">=18"
   },
-  "author": "jyswee <jyswee@gmail.com>",
+  "author": "BandSaaS <joe@bandsaas.com>",
   "license": "SEE LICENSE IN LICENSE",
   "homepage": "https://bandsaas.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/jyswee/bandsaas.git"
+    "url": "git+https://github.com/jyswee/bandsaas.git"
   },
   "keywords": [
     "bandsaas",
@@ -36,5 +37,8 @@
   "devDependencies": {
     "javascript-obfuscator": "^5.4.3"
   },
-  "mcpName": "io.github.jyswee/bandsaas"
+  "mcpName": "io.github.jyswee/bandsaas",
+  "publishConfig": {
+    "access": "public"
+  }
 }
