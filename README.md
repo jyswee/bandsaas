@@ -79,6 +79,17 @@ With a key (for an existing band), pass the `bsk_` key as a bearer token if your
 
 **Try it (no key, no install):** connect to `https://mcp.bandsaas.com/sse`, call `bandsaas_get_started`, then `bandsaas_signup` with a band name + email.
 
+### Prefer a terminal? The CLI
+
+The same platform is available as a CLI with its own local (stdio) MCP server:
+
+```bash
+npm install -g @bandsaas/cli
+bss mcp-serve        # 82 MCP tools over stdio
+```
+
+npm: [`@bandsaas/cli`](https://www.npmjs.com/package/@bandsaas/cli) (first published as `bandsaas-cli`).
+
 ## See it in action
 
 Every part of the business, driven from an agent (click any thumbnail for the full-res video):
